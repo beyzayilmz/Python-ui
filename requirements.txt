@@ -1,0 +1,7 @@
+Flask==2.0.1
+Flask-Cors==3.0.10
+python-dotenv==0.19.1
+requests==2.26.0
+pytest==6.2.5
+pytest-cov==2.12.1
+pydantic==1.8.2

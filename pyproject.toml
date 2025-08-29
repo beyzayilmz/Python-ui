@@ -1,0 +1,26 @@
+[tool]
+name = "my-python-ui"
+version = "0.1.0"
+description = "A Python web application for diet management."
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+flask = "^2.0"
+flask-cors = "^3.0"
+requests = "^2.25"
+pydantic = "^1.8"
+
+[tool.poetry.dev-dependencies]
+pytest = "^6.2"
+black = "^21.7b0"
+isort = "^5.9"
+mypy = "^0.910"
+
+[tool.poetry.scripts]
+start = "src.app:main"

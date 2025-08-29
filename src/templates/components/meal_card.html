@@ -1,0 +1,11 @@
+<div class="meal-card">
+    <h3 class="meal-title">{{ meal.title }}</h3>
+    <p class="meal-description">{{ meal.description }}</p>
+    <p class="meal-calories">Calories: {{ meal.calories }}</p>
+    <p class="meal-macros">
+        Protein: {{ meal.macros.protein }}g, 
+        Fat: {{ meal.macros.fat }}g, 
+        Carbs: {{ meal.macros.carbs }}g
+    </p>
+    <button class="btn btn-primary">Add to Meal Plan</button>
+</div>
